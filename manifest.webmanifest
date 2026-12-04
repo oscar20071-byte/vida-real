@@ -1,0 +1,9 @@
+{
+  "name": "VIDA REAL",
+  "short_name": "VIDA REAL",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f4f8",
+  "theme_color": "#17152d",
+  "icons": []
+}
